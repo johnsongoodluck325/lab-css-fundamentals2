@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form Lab</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            padding: 50px 20px;
+            margin: 0;
+            color: #333;
+        }
+
+        .form-container {
+            background-color: #ffffff;
+            max-width: 400px;
+            margin: 0 auto; 
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            font-size: 24px;
+            font-weight: 700;
+            text-align: center;
+            color: #1a73e8;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            line-height: 2.0; 
+            margin-bottom: 5px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%; 
+            padding: 12px; 
+            box-sizing: border-box; 
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px; 
+            margin-top: 25px;
+        }
+
+        button {
+            flex: 1; 
+            padding: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .btn-submit {
+            background-color: #1a73e8;
+            color: white;
+        }
+
+        .btn-submit:hover {
+            background-color: #1557b0;
+        }
+
+        .btn-reset {
+            background-color: #e4e6eb;
+            color: #4b4b4b;
+        }
+
+        .btn-reset:hover {
+            background-color: #d8dadf;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.85em;
+            color: #777;
+        }
+    </style>
+   
+</head>
+<body>
+
+    <div class="form-container">
+        <h1> Goodluck Registration Form</h1>
+        
+        <form>
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="Goodluck Osayemwenre" required>
+            </div>
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="sarrgoodluck@gmail.com" required>
+            </div>
+           
+            <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="sarr.123" required>
+            </div>
+           
+            <div class="button-group">
+                <button type="submit" class="btn-submit">Register</button>
+                <button type="reset" class="btn-reset">Reset</button>
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Student Lab Exercise. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
